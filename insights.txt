@@ -1,0 +1,5 @@
+QUIZ RESULT INSIGHTS
+Records analyzed: 6
+Average score: 66.66%
+Highest score: 93.33%
+Weak topics: Files
